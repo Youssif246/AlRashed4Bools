@@ -38,6 +38,6 @@ describe('HomeComponent', () => {
   it('should have service pillars configured', () => {
     expect(component.servicePillars.length).toBe(3);
     expect(component.servicePillars[0].title).toBe('تصميم وبناء وتجهيز المسابح');
-    expect(component.servicePillars[0].image).toBe('/last-projects/Luxury-Overflow-Swimming-Pool.jpg');
+    expect(component.servicePillars[0].image).toBe('assets/images/services/beach-pool.jpg');
   });
 });

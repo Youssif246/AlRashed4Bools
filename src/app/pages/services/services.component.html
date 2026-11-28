@@ -74,56 +74,99 @@
         أنظمة وتصاميم المسابح: كيف تختار الطراز الأنسب لمنشأتك؟
       </h2>
       <p class="section-lead-text">
-        تتنوع أنظمة المسابح بحسب طريقة تدوير المياه وتصميم المكان المطلوب؛ نستعرض معك الأنظمة الثلاثة الأكثر طلباً في المملكة بمواصفاتها ومميزاتها:
+        تتنوع أنظمة المسابح بحسب طريقة تدوير المياه وتصميم المكان المطلوب؛ نستعرض معك أحدث وأرقى أنظمة المسابح طلباً في المملكة (المسابح الشاطئية الرملية، الأوفرفلو، السكيمر، والإنفينيتي) بمواصفاتها ومميزاتها:
       </p>
     </div>
 
-    <!-- Pool Types 3-Column Luxury Architecture Cards -->
-    <div class="pool-types-grid">
-      @for (pool of poolTypes; track pool.id) {
-        <article class="pool-type-card" [ngClass]="'theme-' + pool.theme">
-          <!-- Card Image Header -->
-          <div class="pool-card-media">
+    <!-- Pool Types Luxury Showcase Cards (Alternating Landscape Architecture) -->
+    <div class="pool-showcase-list">
+      @for (pool of poolTypes; track pool.id; let idx = $index) {
+        <article class="pool-showcase-card" 
+                 [ngClass]="['theme-' + pool.theme, (idx % 2 === 1) ? 'reverse-layout' : '']">
+          
+          <!-- Visual Media Side (Cinematic Photo Showcase) -->
+          <div class="pool-showcase-media">
             <img [src]="pool.image" 
                  [alt]="pool.imageAlt" 
-                 class="pool-card-img" 
+                 class="pool-showcase-img" 
                  loading="lazy" 
-                 width="600" 
-                 height="380">
-            <div class="pool-media-overlay"></div>
-            <span class="pool-badge floating">{{ pool.badge }}</span>
-            <div class="pool-icon-wrap floating">
-              <i class="fa-solid" [ngClass]="pool.icon"></i>
+                 width="640" 
+                 height="420">
+            <div class="pool-showcase-overlay"></div>
+            
+            <!-- Badges on Media -->
+            <div class="pool-media-badges">
+              <span class="pool-media-badge-primary">
+                <i class="fa-solid" [ngClass]="pool.icon"></i>
+                <span>{{ pool.badge }}</span>
+              </span>
+              <span class="pool-media-badge-secondary">
+                <i class="fa-solid fa-house-chimney"></i>
+                <span>{{ pool.bestFor }}</span>
+              </span>
             </div>
           </div>
 
-          <!-- Card Content Body -->
-          <div class="pool-card-body">
-            <div class="pool-title-group">
-              <h3 class="pool-title">{{ pool.title }}</h3>
-              <span class="pool-title-en">{{ pool.titleEn }}</span>
+          <!-- Content & Engineering Specs Side -->
+          <div class="pool-showcase-content">
+            <!-- Top Meta Header -->
+            <div class="pool-content-meta">
+              <span class="pool-serial-badge">0{{ idx + 1 }}</span>
+              <span class="pool-category-pill">{{ pool.titleEn }}</span>
             </div>
 
-            <p class="pool-desc">{{ pool.description }}</p>
+            <!-- Title Header -->
+            <div class="pool-title-wrapper">
+              <h3 class="pool-main-title">{{ pool.title }}</h3>
+            </div>
 
-            <!-- Quick Highlights Checklist -->
-            <ul class="pool-quick-features">
-              @for (feat of pool.features; track feat) {
-                <li>
-                  <i class="fa-solid fa-circle-check"></i>
-                  <span>{{ feat }}</span>
-                </li>
-              }
-            </ul>
+            <!-- Description -->
+            <p class="pool-main-desc">{{ pool.description }}</p>
+
+            <!-- Engineering Specs Bar -->
+            <div class="pool-specs-strip">
+              <div class="spec-cell">
+                <span class="spec-label">
+                  <i class="fa-solid fa-ruler-vertical"></i>
+                  منسوب المياه
+                </span>
+                <span class="spec-val">{{ pool.waterLevel }}</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">
+                  <i class="fa-solid fa-arrows-spin"></i>
+                  نظام التدوير
+                </span>
+                <span class="spec-val">{{ pool.surgeTank }}</span>
+              </div>
+            </div>
+
+            <!-- Highlights Checklist -->
+            <div class="pool-features-block">
+              <ul class="pool-features-list">
+                @for (feat of pool.features; track feat) {
+                  <li>
+                    <i class="fa-solid fa-check"></i>
+                    <span>{{ feat }}</span>
+                  </li>
+                }
+              </ul>
+            </div>
 
             <!-- Action Button -->
-            <div class="pool-card-action">
+            <div class="pool-action-row">
               <a routerLink="/contact" 
-                 class="pool-cta-btn">
-                <i class="fa-solid fa-file-signature"></i>
+                 [queryParams]="{ service: pool.id }" 
+                 class="pool-primary-action-btn">
                 <span>طلب معاينة وعرض سعر</span>
+                <i class="fa-solid fa-arrow-left"></i>
+              </a>
+              <a [href]="phoneTelLink" class="pool-quick-call-btn" title="اتصال مباشر بالمهندس">
+                <i class="fa-solid fa-phone"></i>
+                <span>استشارة فورية</span>
               </a>
             </div>
+
           </div>
         </article>
       }

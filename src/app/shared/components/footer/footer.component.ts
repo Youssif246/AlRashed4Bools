@@ -17,6 +17,7 @@ export class FooterComponent {
 
   readonly servicesList = [
     { name: 'تصميم وبناء المسابح', route: '/services', fragment: 'pools' },
+    { name: 'المسابح الشاطئية والرملية', route: '/services', fragment: 'pools' },
     { name: 'مسابح الأوفرفلو والإنفينيتي', route: '/services', fragment: 'pools' },
     { name: 'معدات وفلاتر ومضخات المسابح', route: '/services', fragment: 'equipment' },
     { name: 'العزل المائي والحراري', route: '/services', fragment: 'insulation' },
