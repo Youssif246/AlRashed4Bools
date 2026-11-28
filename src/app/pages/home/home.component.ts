@@ -195,7 +195,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
       title: 'الرئيسية — شركة الراشد للمسابح والعوازل والمقاولات العامة بالأحساء',
       description: 'شركة الراشد للمسابح والعوازل والمقاولات العامة في الأحساء والمبرز. خبرة أكثر من 15 عاماً في تصميم وبناء المسابح الشاطئية والرملية، مسابح الأوفرفلو والسكيمر، العزل المائي، وأعمال المقاولات وفق كود البناء السعودي.',
       keywords: 'شركة الراشد, مسابح الأحساء, مسابح شاطئية الأحساء, مسابح رملية السعودية, شركة مسابح المبرز, بناء مسابح السعودية, عوازل الأحساء, مقاول عظم المبرز, مسابح أوفر فلو, مسابح إنفينيتي, فلاتر ومضخات',
-      url: 'https://alrashid-sa.com/'
+      url: 'https://www.rashed4bools.com/'
     });
 
     this.seoService.setStructuredData({
@@ -216,7 +216,7 @@ export class HomeComponent implements OnInit, AfterViewInit, OnDestroy {
         latitude: '25.4166',
         longitude: '49.5484'
       },
-      url: 'https://alrashid-sa.com/',
+      url: 'https://www.rashed4bools.com/',
       priceRange: '$$',
       openingHoursSpecification: [
         {

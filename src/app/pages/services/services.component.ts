@@ -738,7 +738,7 @@ export class ServicesComponent implements OnInit {
       title: 'خدمات المسابح والعوازل والمقاولات — شركة الراشد | الأحساء',
       description: 'دليلك الشامل لبناء وتجهيز المسابح في الأحساء والمبرز: المسابح الشاطئية والرملية، مسابح الأوفرفلو، السكيمر، والإنفينيتي مع مراحل التنفيذ ومعدات الفلترة وضمان 10 سنوات.',
       keywords: 'مسابح الأحساء, مسابح شاطئية الأحساء, مسابح رملية, شركة مسابح المبرز, بناء مسابح السعودية, مسابح أوفرفلو, مسابح سكيمر, مسابح إنفينيتي, تكلفة بناء مسبح, فلاتر ومضخات مسابح, عزل مسابح, شركة الراشد للمسابح',
-      url: 'https://alrashid-sa.com/services'
+      url: 'https://www.rashed4bools.com/services'
     });
 
     // 2. Structured Data (Schema.org) for Pools & Construction
@@ -747,11 +747,11 @@ export class ServicesComponent implements OnInit {
       '@graph': [
         {
           '@type': 'HomeAndConstructionBusiness',
-          '@id': 'https://alrashid-sa.com/#organization',
+          '@id': 'https://www.rashed4bools.com/#organization',
           name: this.company.nameAr,
           alternateName: this.company.shortNameAr,
-          url: 'https://alrashid-sa.com/',
-          logo: 'https://alrashid-sa.com/ALRASHID-Logo.png',
+          url: 'https://www.rashed4bools.com/',
+          logo: 'https://www.rashed4bools.com/ALRASHID-Logo.png',
           telephone: this.company.phoneInternational,
           priceRange: '$$',
           address: {
@@ -774,7 +774,7 @@ export class ServicesComponent implements OnInit {
               '@type': 'Service',
               position: 1,
               name: 'تصميم وبناء وتجهيز المسابح',
-              provider: { '@id': 'https://alrashid-sa.com/#organization' },
+              provider: { '@id': 'https://www.rashed4bools.com/#organization' },
               description: 'تصميم وبناء متكامل لمسابح الأوفرفلو والسكيمر والإنفينيتي مع توريد الفلاتر والمضخات ومعدات التدفئة والشلالات المائية.',
               areaServed: 'المملكة العربية السعودية، المنطقة الشرقية، الأحساء'
             },
@@ -782,7 +782,7 @@ export class ServicesComponent implements OnInit {
               '@type': 'Service',
               position: 2,
               name: 'أعمال العوازل المائية والحرارية',
-              provider: { '@id': 'https://alrashid-sa.com/#organization' },
+              provider: { '@id': 'https://www.rashed4bools.com/#organization' },
               description: 'حماية القواعد والأساسات والمسابح والخزانات والأسطح بأحدث تقنيات العزل المائي والحراري وفق كود البناء السعودي.',
               areaServed: 'المملكة العربية السعودية، المنطقة الشرقية، الأحساء'
             },
@@ -790,7 +790,7 @@ export class ServicesComponent implements OnInit {
               '@type': 'Service',
               position: 3,
               name: 'أعمال المقاولات العامة والإنشاءات والتشطيب',
-              provider: { '@id': 'https://alrashid-sa.com/#organization' },
+              provider: { '@id': 'https://www.rashed4bools.com/#organization' },
               description: 'تنفيذ شامل لأعمال العظم والهياكل الخرسانية والسباكة والكهرباء والتشطيبات وفق اشتراطات كود البناء السعودي.',
               areaServed: 'المملكة العربية السعودية، المنطقة الشرقية، الأحساء'
             }
